@@ -1483,5 +1483,49 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-what-is-lean-a-guide-to-the-software-verifying-a",
+    "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+    "url": "https://www.nature.com/articles/d41586-026-03876-5",
+    "source": "Hacker News",
+    "date": "2026-12-03",
+    "snippet": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-ai-cryptography-breakthroughs-spark-fears-of-a-b",
+    "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+    "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+    "source": "Hacker News",
+    "date": "2026-12-03",
+    "snippet": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-amazon-releases-ergo-its-first-open-weight-ai-mo",
+    "title": "Amazon releases Ergo, its first open-weight AI model with over 1T parameters - Neowin",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2xWbE5mX09xUm1UdUdEbU5BbEsySXdtUEJyX3FvazVGQWxUWW5JR2Y0TEs0dFZkaFZHWnZyWEI3YXRyNUFxSldWVVBLblRoNGFfWERIRFdRQ2Q3S1FzYVpRX3g5MDZ0anNYTFVpbjNsc1hzaXdCYy1lTDBJRk9fMjJMdjFGamU1aElscGpRd3lVR1pCMDJQZENjTDA5NUEtS1Z5dFBEYw",
+    "source": "Google News",
+    "date": "2026-12-01",
+    "snippet": "Amazon releases Ergo, its first open-weight AI model with over 1T parameters&nbsp;&nbsp;Neowin",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-nvidia-s-sam-stanwyck-super-intelligence-simulat",
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "source": "NVIDIA Newsroom",
+    "date": "2026-12-03",
+    "snippet": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "NVIDIA"
   }
 ]
