@@ -1527,5 +1527,27 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "NVIDIA"
+  },
+  {
+    "id": "2026-nvidia-s-rory-kelleher-in-healthcare-ai-agents-h",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "source": "NVIDIA Newsroom",
+    "date": "2026-12-03",
+    "snippet": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher,",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "NVIDIA"
+  },
+  {
+    "id": "2026-nvidia-s-rory-kelleher-in-healthcare-ai-agents-h",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "source": "NVIDIA Blog",
+    "date": "2026-12-03",
+    "snippet": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher,",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "NVIDIA"
   }
 ]
