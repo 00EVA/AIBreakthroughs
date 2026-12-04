@@ -1549,5 +1549,27 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "NVIDIA"
+  },
+  {
+    "id": "2026-anthropic-s-ai-driven-cryptography-breakthrough",
+    "title": "Anthropic's AI-driven cryptography breakthrough",
+    "url": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
+    "source": "Hacker News",
+    "date": "2026-12-04",
+    "snippet": "Anthropic's AI-driven cryptography breakthrough",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Anthropic"
+  },
+  {
+    "id": "2026-deepseek-weighs-limits-on-open-weight-ai-release",
+    "title": "DeepSeek Weighs Limits on Open-Weight AI Releases - BankInfoSecurity",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjdsNFFuYWNqUnFfUFdKNGJTM2FMOExNVURPTDFMQ0dDRDFnb3ItZmI1aTZiVmpoSTVwVFQ4Sk9GZ2VXVXpOeVZnSnpkMVF3NjYtZnl5T0xhemh6YlF0bS1lX0ZDREtEYWphcklYOEM3ZW9wOVlHaFpCek1wVmIyOVNQc1VUcEJmMlBUU2JZaWdMblVV",
+    "source": "Google News",
+    "date": "2026-12-04",
+    "snippet": "DeepSeek Weighs Limits on Open-Weight AI Releases&nbsp;&nbsp;BankInfoSecurity",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "DeepSeek"
   }
 ]
