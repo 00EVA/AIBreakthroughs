@@ -1571,5 +1571,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "DeepSeek"
+  },
+  {
+    "id": "2026-ask-hn-why-aren-t-we-also-seeing-major-ai-breakt",
+    "title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
+    "url": "https://news.ycombinator.com/item?id=50776838",
+    "source": "Hacker News",
+    "date": "2026-12-05",
+    "snippet": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
