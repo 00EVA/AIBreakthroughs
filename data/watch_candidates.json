@@ -1604,5 +1604,27 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-leonardo-de-moura-lean-language-author-deserves",
+    "title": "Leonardo de Moura (Lean language author) deserves the Fields Medal",
+    "url": "https://news.ycombinator.com/item?id=50796465",
+    "source": "Hacker News",
+    "date": "2026-12-07",
+    "snippet": "This language is involved in all of the most significant mathematical breakthroughs of the recent year. It&#x27;s the core technology in the AI transformation as it&#x27;s been used in math and software development to maintain sustainability<p>Without Lean AIs are just mathematical jukeboxes. And we",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-beyond-pixels-grounding-video-world-models-with",
+    "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+    "url": "https://huggingface.co/papers/2612.07837",
+    "source": "HF daily papers",
+    "date": "2026-12-04",
+    "snippet": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generat",
+    "impact": 7,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
