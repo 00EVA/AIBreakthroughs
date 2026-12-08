@@ -1637,5 +1637,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "OpenAI"
+  },
+  {
+    "id": "2026-the-verge-s-2026-in-review",
+    "title": "The Verge’s 2026 in review",
+    "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "source": "The Verge AI",
+    "date": "2026-12-08",
+    "snippet": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
