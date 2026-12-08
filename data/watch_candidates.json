@@ -1626,5 +1626,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-openai-claims-another-maths-breakthrough-as-poin",
+    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "source": "Hacker News",
+    "date": "2026-12-08",
+    "snippet": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "OpenAI"
   }
 ]
