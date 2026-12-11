@@ -1725,5 +1725,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Anthropic"
+  },
+  {
+    "id": "2026-openai-says-gpt-6-3-astra-now-natively-understan",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "source": "The Verge AI",
+    "date": "2026-12-11",
+    "snippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this informat",
+    "impact": 7,
+    "surprise": 6,
+    "org_hint": "OpenAI"
   }
 ]
