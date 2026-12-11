@@ -1714,5 +1714,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-proof-or-hack-hacks-are-contagious-intelligence",
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "url": "https://huggingface.co/papers/2612.15466",
+    "source": "HF daily papers",
+    "date": "2026-12-09",
+    "snippet": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean co",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Anthropic"
   }
 ]
