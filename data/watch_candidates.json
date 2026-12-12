@@ -1736,5 +1736,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "OpenAI"
+  },
+  {
+    "id": "2026-anthropic-expected-to-announce-ai-discovered-cry",
+    "title": "Anthropic Expected to Announce AI-Discovered Cryptanalytic Breakthrough This Week - tokenpost.com",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ORmJtbTdHVGJZeGpWRUtpbGlmdXhUSW9TY2liaUlxRVAzZ191a3BlRkladFhnZlN0eEsxQ0FnVkJzTmE2elA4U1lYdUhPTnhPb04weXBablVyZGs",
+    "source": "Google News",
+    "date": "2026-11-30",
+    "snippet": "Anthropic Expected to Announce AI-Discovered Cryptanalytic Breakthrough This Week&nbsp;&nbsp;tokenpost.com",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Anthropic"
   }
 ]
