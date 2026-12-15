@@ -1758,5 +1758,27 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "OpenAI"
+  },
+  {
+    "id": "2026-hugging-face-lists-over-3-million-open-weight-mo",
+    "title": "Hugging Face lists over 3 million open-weight models as labs publish copy files - TechGig",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVVpldlBuOW5feDYtWXU3T1U2OE5ZMmhkZlp0LU5YZkdCbWl1UnBlQl9vQTNWeUpDM3I4QXlxeUNoMHloS0pReXdaQ1hKcTJTVjQ2eXBEd3dTRUVfdUhOUGVUc21ldEZ6ZzB4OTllajJpYlJuY0UyRnVadFp1R3dkUkpKYVhyR0p4SloxeFF3czR3bU9HdzREOVRteFBocmI1cE5MUEdFRHJZX0E0NWdCaXQtRll0TUhE0gG-AUFVX3lxTE9taXdhRDdPVHhZNXlZVnRhOHN4bW9MUXVwdWtSSTc4eDZ3b2RsQllkb3FBS1VkTVM2Y1dQb25ZYmozQm9Pb1lsOVUxWm80c0VGWHlEXzR2UWFEaVkzdlJFamEzT2tUOWdrX2dFbHBrU0tUV3cxWVlQM0d0TldsNHVtWl9XcjdEa2FBVXNkTVkwZ3JYV2FZOUNHdHNUOXJOTkx2TlJOSW5Xamk5S1BQdVQ3cVlWeFJxU0wtZzM2T3c",
+    "source": "Google News",
+    "date": "2026-12-15",
+    "snippet": "Hugging Face lists over 3 million open-weight models as labs publish copy files&nbsp;&nbsp;TechGig",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-gemini-ai-is-getting-a-muse-like-agentic-makeove",
+    "title": "Gemini AI is getting a Muse-like agentic makeover",
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "source": "The Verge AI",
+    "date": "2026-12-14",
+    "snippet": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Google DeepMind"
   }
 ]
