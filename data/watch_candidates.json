@@ -1802,5 +1802,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-ask-hn-which-new-problems-are-open-now-in-math-d",
+    "title": "Ask HN: Which new problems are open now in math due to AI breakthroughs?",
+    "url": "https://news.ycombinator.com/item?id=50923875",
+    "source": "Hacker News",
+    "date": "2026-12-16",
+    "snippet": "Very noob-ish question from someone who understands math at BSc level and for sure can’t comprehend the complexity of problems and solutions now AI solved.<p>But I wonder, with all new advancements and breakthroughs in the maths: what is coming next? Which new areas and fields in maths are open now?",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
