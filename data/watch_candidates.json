@@ -1824,5 +1824,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-mistral-thinks-its-new-open-weight-ai-models-are",
+    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+    "source": "WIRED AI",
+    "date": "2026-12-17",
+    "snippet": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Mistral AI"
   }
 ]
