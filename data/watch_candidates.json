@@ -1846,5 +1846,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-chinese-researcher-stirs-encryption-fears-with-c",
+    "title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+    "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+    "source": "Hacker News",
+    "date": "2026-12-18",
+    "snippet": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
