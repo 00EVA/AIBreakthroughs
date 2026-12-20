@@ -1857,5 +1857,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-simple-ai-agents-outperform-complex-analysis-too",
+    "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+    "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+    "source": "The Decoder",
+    "date": "2026-12-20",
+    "snippet": "<p><img width=\"1376\" height=\"768\" src=\"https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png\" class=\"attachment-full size-full wp-post-image\" alt=\"\" style=\"height: auto; margin-bottom: 10px;\" decoding=\"async\" /></p>\n<p>        Anthropic published a study showing that simple",
+    "impact": 7,
+    "surprise": 6,
+    "org_hint": "Anthropic"
   }
 ]
