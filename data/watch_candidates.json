@@ -1868,5 +1868,27 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Anthropic"
+  },
+  {
+    "id": "2026-anthropic-s-critics-say-it-s-trying-to-keep-the",
+    "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself - Axios",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw",
+    "source": "Google News",
+    "date": "2026-12-20",
+    "snippet": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself&nbsp;&nbsp;Axios",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Anthropic"
+  },
+  {
+    "id": "2026-mistral-releases-nano-and-flash-5-open-weight-mo",
+    "title": "Mistral releases Nano and Flash 5 open-weight models - Online Tech Tips",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3dxRzhQenBydmZCNy11bHItejRFZHpLLUJJdjZvY3hxc0U5d3lSa2dsOXVlY3BVcm5BcG5IZHQxc1p2QnBTSjh0QzRCcExPMFp1bXBIRHRNX0h3YkM2ZEtNYTZlSTZVRnVKT3NLZkg0bEpHZ1REVmI4OGJzSWJKSXR0WUw4RU1iT2pGeHJNbw",
+    "source": "Google News",
+    "date": "2026-12-21",
+    "snippet": "Mistral releases Nano and Flash 5 open-weight models&nbsp;&nbsp;Online Tech Tips",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Mistral AI"
   }
 ]
