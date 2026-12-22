@@ -1890,5 +1890,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Mistral AI"
+  },
+  {
+    "id": "2026-organizational-agi-from-autonomous-agents-to-sel",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://arxiv.org/abs/2612.31967",
+    "source": "arXiv cs.AI",
+    "date": "2026-12-22",
+    "snippet": "arXiv:2612.31967v1 Announce Type: new Abstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires pro",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
