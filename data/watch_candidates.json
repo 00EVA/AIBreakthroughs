@@ -1923,5 +1923,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-new-ai-breakthroughs-cut-encryption-s-survival-c",
+    "title": "New AI breakthroughs cut encryption's survival clock",
+    "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+    "source": "Hacker News",
+    "date": "2026-12-23",
+    "snippet": "New AI breakthroughs cut encryption's survival clock",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
