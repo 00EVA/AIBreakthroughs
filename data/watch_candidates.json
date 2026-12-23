@@ -1912,5 +1912,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-decentralized-agent-swarms-how-do-agents-communi",
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "url": "https://huggingface.co/papers/2612.31265",
+    "source": "HF daily papers",
+    "date": "2026-12-18",
+    "snippet": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication,",
+    "impact": 7,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
