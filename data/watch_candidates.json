@@ -1945,5 +1945,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Google DeepMind"
+  },
+  {
+    "id": "2026-organizational-agi-from-autonomous-agents-to-sel",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://huggingface.co/papers/2612.31967",
+    "source": "HF daily papers",
+    "date": "2026-12-24",
+    "snippet": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capabil",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
