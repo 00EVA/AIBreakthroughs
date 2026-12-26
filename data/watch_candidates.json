@@ -1967,5 +1967,16 @@
     "impact": 6,
     "surprise": 6,
     "org_hint": "Google DeepMind"
+  },
+  {
+    "id": "2026-continuous-diffusion-language-models-can-beat-gp",
+    "title": "Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks",
+    "url": "https://arxiv.org/abs/2612.40371",
+    "source": "arXiv cs.CL",
+    "date": "2026-12-26",
+    "snippet": "arXiv:2612.40371v1 Announce Type: new Abstract: Continuous diffusion language models (CDLMs) generate multiple text tokens by jointly denoising continuous token representation sequences. This multi-token prediction property distinguishes CDLMs from autoregressive (AR) GPT-style large language models, which generate one token at a time. In this paper, we show CDLMs can outperform the AR baseline wi",
+    "impact": 7,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
