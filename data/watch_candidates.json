@@ -1978,5 +1978,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2026-encore-training-free-few-step-diffusion-sampling",
+    "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+    "url": "https://huggingface.co/papers/2612.47778",
+    "source": "HF daily papers",
+    "date": "2026-12-30",
+    "snippet": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for po",
+    "impact": 7,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
