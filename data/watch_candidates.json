@@ -1989,5 +1989,16 @@
     "impact": 7,
     "surprise": 6,
     "org_hint": "Unattributed"
+  },
+  {
+    "id": "2027-breakthrough-in-millennium-prize-problem-using-a",
+    "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
+    "url": "https://bsdproof.com/#conjecture",
+    "source": "Hacker News",
+    "date": "2027-01-01",
+    "snippet": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
+    "impact": 6,
+    "surprise": 6,
+    "org_hint": "Unattributed"
   }
 ]
